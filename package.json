@@ -1,0 +1,14 @@
+{
+  "name": "markdown-slide-splitter",
+  "version": "1.0.0",
+  "description": "Split markdown files into individual slides and convert to PDF",
+  "author": "Gabi Teodoru <gabiteodoru@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "markdown-it": "^13.0.0",
+    "puppeteer": "^21.0.0"
+  },
+  "scripts": {
+    "install-global": "npm install -g markdown-it puppeteer"
+  }
+}
