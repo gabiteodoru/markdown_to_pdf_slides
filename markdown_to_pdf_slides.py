@@ -54,6 +54,7 @@ def convert_html_to_pdf(html_file):
         pdf_file = html_file.replace('.html', '.pdf')
         result = subprocess.run([
             'weasyprint',
+            '--encoding', 'utf-8',
             html_file, 
             pdf_file
         ], capture_output=True, text=True, check=True)
@@ -89,6 +90,7 @@ def create_html_from_markdown(md_file, font_scale=1.0):
         clean_html = f'''<!DOCTYPE html>
 <html>
 <head>
+    <meta charset="utf-8">
     <style>
         @page {{
             size: 1024px 720px;
